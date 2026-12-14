@@ -2,10 +2,10 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "./src/js/bootstrap.js":
-/*!*****************************!*\
-  !*** ./src/js/bootstrap.js ***!
-  \*****************************/
+/***/ "./assets/js/bootstrap.js":
+/*!********************************!*\
+  !*** ./assets/js/bootstrap.js ***!
+  \********************************/
 /***/ (function(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
@@ -18,7 +18,12 @@ __webpack_require__.r(__webpack_exports__);
  */
 /* Import all plugins from bootstrap */
 
-window.bootstrap = bootstrap__WEBPACK_IMPORTED_MODULE_0__;
+
+// Add bootstrap to the global Drupal object.
+(function (Drupal) {
+  Drupal.bootstrap = Drupal.bootstrap || bootstrap__WEBPACK_IMPORTED_MODULE_0__;
+})(window.Drupal);
+
 /* Export all plugins from bootstrap */
 /* harmony default export */ __webpack_exports__["default"] = (bootstrap__WEBPACK_IMPORTED_MODULE_0__);
 
@@ -183,7 +188,7 @@ window.bootstrap = bootstrap__WEBPACK_IMPORTED_MODULE_0__;
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module depends on other loaded chunks and execution need to be delayed
-/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["vendors~bootstrap"], function() { return __webpack_require__("./src/js/bootstrap.js"); })
+/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["vendors~bootstrap"], function() { return __webpack_require__("./assets/js/bootstrap.js"); })
 /******/ 	__webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 /******/ 	
 /******/ })()
