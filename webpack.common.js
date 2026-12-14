@@ -2,15 +2,15 @@
 
 module.exports = {
   entry: {
-    bootstrap: ["./src/js/bootstrap.js"],
-    "kraken.alert.display": ["./src/js/kraken.alert.display.js"],
-    "kraken.carousel": ["./src/js/kraken.carousel.js"],
-    "kraken.dismiss": ["./src/js/kraken.dismiss.js"],
-    "kraken.mediaquery": ["./src/js/kraken.mediaquery.js"],
-    "kraken.misc": ["./src/js/kraken.misc.js"],
-    "kraken.scroll": ["./src/js/kraken.scroll.js"],
-    "kraken.sticky": ["./src/js/kraken.sticky.js"],
-    "kraken.video": ["./src/js/kraken.video.js"],
+    bootstrap: ["./assets/js/bootstrap.js"],
+    "kraken.alert.display": ["./assets/js/kraken.alert.display.js"],
+    "kraken.carousel": ["./assets/js/kraken.carousel.js"],
+    "kraken.dismiss": ["./assets/js/kraken.dismiss.js"],
+    "kraken.mediaquery": ["./assets/js/kraken.mediaquery.js"],
+    "kraken.misc": ["./assets/js/kraken.misc.js"],
+    "kraken.scroll": ["./assets/js/kraken.scroll.js"],
+    "kraken.sticky": ["./assets/js/kraken.sticky.js"],
+    "kraken.video": ["./assets/js/kraken.video.js"],
   },
   optimization: {
     splitChunks: {
