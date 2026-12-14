@@ -151,16 +151,16 @@ class PageHooks
         }
 
         $css = ':root {
-      --default-color-link: ' . $this->setting('clf_theme_link_colour') . ';
-      --default-color-link-hover: ' . $this->setting('clf_theme_link_hover_colour') . ';
-      --default-color-link-active: ' . $this->setting('clf_theme_link_active_colour') . ';
-      --leading: ' . $this->setting('clf_theme_leading') . ';
-      --base-font-size: ' . $this->setting('clf_theme_base_font_size') . ';
-      --text-font-stack: ' . $sans . ';
-      --alternate-font-stack: ' . $serif . ';
-      --code-font-stack: menlo, monaco, consolas, "Liberation Mono", "Courier New", monospace;
-    }
-    #ubc7-unit { background-color: ' . $this->setting('clf_theme_unitbar_colour') . ' !important; }';
+        --default-color-link: ' . $this->setting('clf_theme_link_colour') . ';
+        --default-color-link-hover: ' . $this->setting('clf_theme_link_hover_colour') . ';
+        --default-color-link-active: ' . $this->setting('clf_theme_link_active_colour') . ';
+        --leading: ' . $this->setting('clf_theme_leading') . ';
+        --base-font-size: ' . $this->setting('clf_theme_base_font_size') . ';
+        --text-font-stack: ' . $sans . ';
+        --alternate-font-stack: ' . $serif . ';
+        --code-font-stack: menlo, monaco, consolas, "Liberation Mono", "Courier New", monospace;
+        }
+        #ubc7-unit { background-color: ' . $this->setting('clf_theme_unitbar_colour') . ' !important; }';
 
         $attachments['#attached']['html_head'][] = [
             ['#tag' => 'style', '#value' => $css],
